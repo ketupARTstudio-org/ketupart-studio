@@ -136,6 +136,11 @@ export function SiteHeader({ isSubpage = false }: SiteHeaderProps) {
                             <b>Foundly</b> - Personal Address Book
                           </SmartLink>
                         </li>
+                        <li>
+                          <a href="https://salahio.com" target="_blank" rel="noreferrer">
+                            <b>Salahio</b> - Prayer Companion
+                          </a>
+                        </li>
                       </ul>
                     </li>
                     <li>

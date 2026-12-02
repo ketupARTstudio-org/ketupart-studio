@@ -132,6 +132,8 @@ export function SiteFooter({ isSubpage = false }: SiteFooterProps) {
                           <li><SmartLink href={goflyTermsHref}>GoFly Terms of Services</SmartLink></li>
                           <li><SmartLink href={foundlyPrivacyHref}>Foundly Privacy Policy</SmartLink></li>
                           <li><SmartLink href={foundlyTermsHref}>Foundly Terms of Services</SmartLink></li>
+                          <li><a href="https://salahio.com/privacy/" target="_blank" rel="noreferrer">Salahio Privacy Policy</a></li>
+                          <li><a href="https://salahio.com/terms/" target="_blank" rel="noreferrer">Salahio Terms of Services</a></li>
                           <li><SmartLink href={productPrivacyHref}>Product Privacy Policy</SmartLink></li>
                           <li><SmartLink href={productShippingHref}>Product Shipping Policy</SmartLink></li>
                           <li><SmartLink href={productRefundHref}>Product Refund Policy</SmartLink></li>

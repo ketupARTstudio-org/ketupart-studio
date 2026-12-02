@@ -492,6 +492,27 @@ function ProductsPanel() {
           </div>
         </div>
       </article>
+      <article className={styles.product}>
+        <img src="/assets/images/Salahio/salahio-icon.png" alt="Salahio" />
+        <div>
+          <small className={styles.tag}>Prayer companion</small>
+          <h3>Salahio</h3>
+          <p>Pray on time. Learn a little every day. Prayer times with the full Azan, Qibla direction, the Quran and daily worship tools in one free, ad-free app.</p>
+          <div className={styles.inlineActions}>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.ketupartstudio.salahio"
+              target="_blank"
+              rel="noreferrer"
+              className={styles.btnPrimary}
+            >
+              Google Play
+            </a>
+            <a href="https://salahio.com" target="_blank" rel="noreferrer" className={styles.btnGhost}>
+              Visit website
+            </a>
+          </div>
+        </div>
+      </article>
     </div>
   );
 }
