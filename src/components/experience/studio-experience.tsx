@@ -507,6 +507,9 @@ function ProductsPanel() {
             >
               Google Play
             </a>
+            <a href="https://apps.apple.com/app/salahio/id6841452535" target="_blank" rel="noreferrer" className={styles.btnGhost}>
+              App Store
+            </a>
             <a href="https://salahio.com" target="_blank" rel="noreferrer" className={styles.btnGhost}>
               Visit website
             </a>
